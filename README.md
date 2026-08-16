@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GOCG770928HGTNND01
+GOCG770928HGTNND01
